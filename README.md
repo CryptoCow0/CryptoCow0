@@ -1,4 +1,4 @@
-## Hi I'm CryptoCow! I'm a flutter/php developer interested in testing and correctness!
+## Hi I'm CryptoCow! I'm a flutter/php/Ocaml developer interested in testing and correctness!
 
 <!-- # Personal Projects -->
 <!--- Planlli the assignment tracker version 1.0 is live! Check it out at <a href="https://Planlli.com">Planlli</a> -->
